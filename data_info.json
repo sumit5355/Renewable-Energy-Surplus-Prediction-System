@@ -1,0 +1,32 @@
+{
+    "total_samples": 64705,
+    "date_range": {
+        "start": "2010-01-01",
+        "end": "2023-12-31"
+    },
+    "columns": [
+        "temp",
+        "humidity",
+        "cloudcover",
+        "windspeed",
+        "sealevelpressure",
+        "hour",
+        "day_of_year",
+        "solar_energy_kwh",
+        "datetime"
+    ],
+    "solar_energy_stats": {
+        "min": 0.0,
+        "max": 126.48,
+        "mean": 13.199805919171625,
+        "median": 0.036,
+        "percentiles": {
+            "25": 0.0,
+            "50": 0.036,
+            "75": 16.908,
+            "90": 48.84,
+            "95": 68.4,
+            "99": 93.42
+        }
+    }
+}

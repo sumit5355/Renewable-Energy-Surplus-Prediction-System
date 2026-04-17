@@ -1,0 +1,26 @@
+{
+    "train_size": 45269,
+    "val_size": 9681,
+    "test_size": 9683,
+    "sequence_length": 24,
+    "forecast_horizon": 36,
+    "n_features": 7,
+    "feature_columns": [
+        "temp",
+        "humidity",
+        "cloudcover",
+        "windspeed",
+        "sealevelpressure",
+        "hour",
+        "day_of_year"
+    ],
+    "feature_importance": {
+        "temp": "Affects panel efficiency",
+        "humidity": "Impacts radiation absorption",
+        "cloudcover": "Direct impact on solar radiation",
+        "windspeed": "Affects panel temperature",
+        "sealevelpressure": "Weather indicator",
+        "hour": "Daily patterns",
+        "day_of_year": "Seasonal patterns"
+    }
+}

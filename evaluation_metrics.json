@@ -1,0 +1,19 @@
+{
+    "confusion_matrix": {
+        "true_negatives": 6467,
+        "false_positives": 850,
+        "false_negatives": 127,
+        "true_positives": 2239
+    },
+    "performance_metrics": {
+        "accuracy": 0.8991015181245482,
+        "false_positive_rate": 0.11616782834495011,
+        "true_positive_rate": 0.9463229078613694,
+        "precision": 0.724830042084817
+    },
+    "business_impact": {
+        "cost_per_false_positive": 1.9799708878757438,
+        "total_false_positive_cost": 1682.9752546943823,
+        "number_of_affected_predictions": 850
+    }
+}
